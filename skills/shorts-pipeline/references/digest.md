@@ -246,7 +246,7 @@ After any change to either file, `"$PY" .claude/skills/shorts-pipeline/scripts/l
 - [a5655b06] replaced by [ccefedef]: the no-face layout is only for a video where the owner's face is nowhere, or when they ask for the screen only.
 - [a5655b06] replaced by [1d91faa8]: two viable shorts may share a sub-part; still check videos that arrive together against each other for one shared talk.
 - [1ac6ec5c] replaced by [bba0dca8]: cuts in a delivered piece are ffmpeg cuts of the delivered file at a quiet point, not a re-render on the source clock.
-- [bba0dca8] replaced by [00bdcc51]: exports must convert to TV range (`scale=out_range=tv`, `-color_range tv`, a decoded frame checked), so a cut fix keeps its own file's format, not `-pix_fmt yuvj420p -color_range pc`; `.claude/skills/shorts/scripts/export.sh` has no range step yet.
+- [bba0dca8] replaced by [00bdcc51]: exports must convert to TV range (`scale=out_range=tv`, `-color_range tv`, a decoded frame checked), instead of the full-range `-pix_fmt yuvj420p -color_range pc` a cut fix keeps, which the owner's editor washes out; `.claude/skills/shorts/scripts/export.sh` writes no range flag, so it has no explicit TV step yet.
 - [7d1dad3a] replaced by [29339550]: plan one scene per idea (about 2 sentences, never under ~4 s), not one per sentence.
 - [7f7136e8] replaced by [4f1999ff]: a plain "go" means style B; purple only on "go purple".
 - [ba7af766] replaced by [955098b3]: after round 4 of a face fix, at most one more round, only for screen text glued to the head; small specks are listed as open.
