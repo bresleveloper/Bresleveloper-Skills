@@ -1,0 +1,4 @@
+# machine-specific: paths, keep picks and run records stay on the machine
+config.json
+keep.txt
+runs/

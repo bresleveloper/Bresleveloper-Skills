@@ -1,0 +1,6 @@
+{
+  "projectsRoot": "%USERPROFILE%\\Videos\\projects",
+  "remotionDirs": ["%USERPROFILE%\\Videos\\remotion-app"],
+  "safeDir": "%USERPROFILE%\\Videos\\finished",
+  "keepFolders": ["tools"]
+}
